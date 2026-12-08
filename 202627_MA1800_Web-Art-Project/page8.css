@@ -1,0 +1,31 @@
+body {
+  font-family: Impact, serif;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 20px;
+  padding: 20px;
+  text-align: center;
+  background-image: url("assets/Sunbeam2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-image: 100%;
+}
+
+h1 {
+  font-size: 55px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  text-shadow: 6px 6px 6px rgba(0, 0, 0, 1);
+  -webkit-text-stroke: 1px #ffffff;
+  -webkit-text-fill-color: #000000;
+}
+
+p {
+  font-size: 30px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 1);
+   text-shadow: 6px 6px 6px rgba(0, 0, 0, 1);
+  -webkit-text-stroke: 0.1px #ffffff;
+  -webkit-text-fill-color: #000000;
+}

@@ -1,0 +1,65 @@
+body {
+  font-family: Impact, serif;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 20px;
+  padding: 20px;
+  text-align: center;
+  background-image: url("assets/Sunbeam2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-image: 100%;
+}
+
+h1 {
+  font-size: 55px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  text-shadow: 6px 6px 6px rgba(0, 0, 0, 1);
+  -webkit-text-stroke: 1px #ffffff;
+  -webkit-text-fill-color: #000000;
+}
+
+#ComicStrips {
+  position: relative;
+  margin: 0 auto;
+  width: 463px;
+  height: 718px;
+}
+
+#ComicStrips div {
+  position: absolute;
+  width: 200px;
+  height: 200px; 
+}
+
+#ComicStrips img:hover {
+  transform: scale(1.1);
+  filter: grayscale(40%);
+}
+
+.Row1a { 
+  top: 0;     
+  left: 32px; }
+.Row1b { 
+  top: 9px;   
+  left: 134px; }
+.Row2  { 
+  top: 150px; 
+  left: 32px; }
+.Row3a { 
+  top: 297px; 
+  left: 229px; }
+.Row3b { 
+  top: 312px; 
+  left: 34px; }
+.Row4a { 
+  top: 488px; 
+  left: 0; }
+.Row4b { 
+  top: 451px; 
+  left: 114px; }
+.Row4c { 
+  top: 518px; 
+  left: 263px; }
+
